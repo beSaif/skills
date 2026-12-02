@@ -1,0 +1,6 @@
+[
+  { "id": "l01", "clip": "start", "offset": 0.5, "text": "So this is where you start. You describe what you want the way you'd explain it to a colleague... and hit generate." },
+  { "id": "l02", "clip": "result", "text": "A few seconds later it's all laid out. You can change whatever you like before you share it." },
+  { "id": "l03", "clip": "share", "text": "And that's the whole loop. Here's what the other person sees." },
+  { "id": "l04", "clip": "share", "after": "l03", "gap": 0.6, "text": "All of this runs on open models, on your own servers." }
+]
